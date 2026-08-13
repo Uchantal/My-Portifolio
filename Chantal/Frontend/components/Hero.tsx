@@ -1,0 +1,8 @@
+import Image from 'next/image'
+import Link from 'next/link'
+import { GithubIcon, LinkedinIcon } from './Icons'
+import { site } from '../data/site'
+export function Hero() { return <section id="home" className="relative min-h-screen overflow-hidden pt-20"><div className="hero-grid absolute inset-0" /><div className="container relative grid min-h-[calc(100vh-5rem)] items-center gap-12 py-16 lg:grid-cols-[1.2fr_.8fr]">
+  <div><p className="eyebrow">Hello, I’m Chantal</p><h1 className="max-w-4xl font-display text-[clamp(3.7rem,8vw,7.6rem)] font-bold uppercase leading-[.88] tracking-[-.055em]">Full-Stack<br/><span className="text-accent">Software</span><br/>Engineer</h1><p className="mt-8 max-w-2xl text-base leading-7 text-muted sm:text-lg">{site.intro}</p><div className="mt-9 flex flex-wrap gap-4"><Link href="#projects" className="button-primary">View my projects <span>↘</span></Link><Link href="#contact" className="button-secondary">Contact me</Link></div><div className="mt-10 flex gap-4"><a className="social" href={site.github} aria-label="GitHub"><GithubIcon/></a><a className="social" href={site.linkedin} aria-label="LinkedIn"><LinkedinIcon/></a></div></div>
+  <div className="relative mx-auto w-full max-w-md"><div className="absolute -inset-4 border border-accent/20"/><div className="relative aspect-[4/5] overflow-hidden bg-panel"><Image src="/chantal-profile.jpeg" alt="Chantal, Full-Stack Software Engineer" fill priority sizes="(max-width: 1024px) 100vw, 448px" className="object-cover object-[center_25%]"/></div><div className="absolute -bottom-5 -left-5 bg-accent px-5 py-4 text-xs font-bold uppercase tracking-[.18em] text-ink">Available for opportunities</div></div>
+</div></section> }

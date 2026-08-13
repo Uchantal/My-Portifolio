@@ -1,0 +1,1 @@
+export function SectionHeading({ eyebrow, title, intro }: { eyebrow: string; title: string; intro?: string }) { return <div className="mb-14 max-w-3xl"><p className="eyebrow">{eyebrow}</p><h2 className="section-title">{title}</h2>{intro && <p className="mt-5 max-w-2xl leading-7 text-muted">{intro}</p>}</div> }

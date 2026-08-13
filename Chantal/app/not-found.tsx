@@ -1,0 +1,1 @@
+import Link from 'next/link'; export default function NotFound(){return <main className="container grid min-h-screen place-items-center text-center"><div><p className="eyebrow justify-center">404</p><h1 className="section-title">Project not found</h1><Link href="/" className="button-primary mt-8">Return home</Link></div></main>}
