@@ -7,6 +7,7 @@ export const site = {
   instagram: 'https://www.instagram.com/chantl_shi/',
   facebook: 'https://facebook.com/your-username',
   whatsapp: 'https://wa.me/250000000000',
+  phone: '',
   intro: 'I build modern web and mobile applications, from user interfaces and backend APIs to databases, cloud deployment, DevOps, and AI-enabled features.',
 }
 
@@ -21,4 +22,16 @@ export const skillGroups = [
 ]
 
 export const experience: { period: string; title: string; organization: string; description: string }[] = []
-export const education: { degree: string; university: string; location: string; year: string; achievements: string[] }[] = []
+export const education = [{
+  degree: 'Bachelor of Software Engineering',
+  university: 'African Leadership University',
+  location: 'Kigali, Rwanda',
+  year: '',
+  achievements: [],
+}]
+
+export const careerHighlights = [
+  { value: '3+', label: 'Years of experience', detail: 'Building software since 2023' },
+  { value: '15+', label: 'Full Stack projects', detail: 'Web, mobile, and backend systems' },
+  { value: '5+', label: 'DevOps projects', detail: 'Cloud, automation, and delivery workflows' },
+]

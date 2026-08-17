@@ -2,7 +2,7 @@ export type Project = {
   slug: string
   name: string
   summary: string
-  image: string
+  image?: string
   technologies: string[]
   github?: string
   live?: string
@@ -40,16 +40,15 @@ export const projects: Project[] = [
   {
     slug: 'civicvoice-mobile-app',
     name: 'CivicVoice Mobile App',
-    image: '/projects/project-placeholder.svg',
     github: 'https://github.com/dzuokumor/Civic-voice',
-    technologies: ['Flutter', 'Dart', 'BLoC', 'Hydrated BLoC', 'SQLite', 'Flask', 'SQLAlchemy', 'REST API', 'Secure Storage', 'Localization'],
+    technologies: ['Flutter', 'Dart', 'BLoC', 'Hydrated BLoC', 'SQLite', 'REST API', 'Secure Storage', 'Localization'],
     summary: 'A privacy-focused mobile and web platform that lets citizens report governance issues anonymously and follow verified reports through public dashboards.',
     overview: 'CivicVoice supports civic engagement and accountability in Sub-Saharan Africa. Citizens can submit governance reports without creating accounts, while moderators verify submissions before approved reports appear publicly.',
     problem: 'Citizens may witness corruption, misuse of funds, or abuse of power but avoid reporting it because they fear retaliation and lack trusted, privacy-focused reporting channels.',
     solution: 'A multilingual reporting platform that separates anonymous citizen submissions from protected moderator workflows, issues tracking references, and publishes verified information without exposing reporter identities.',
     role: 'Documentation and Design Specialist.',
     challenges: ['Protecting reporter privacy', 'Anonymous report tracking', 'Secure evidence and file handling', 'Multilingual mobile experiences', 'Moderator verification workflows'],
-    architecture: 'A Flutter application uses BLoC for state management, SQLite for local persistence, secure storage for sensitive device data, and HTTP services for API communication. The repository also includes a Python backend using Flask, SQLAlchemy, migrations, and CORS.',
+    architecture: 'A Flutter application uses BLoC for state management, SQLite for local persistence, secure storage for sensitive device data, and HTTP services for API communication. The repository also includes backend services for data handling and cross-origin API access.',
     features: ['Anonymous issue reporting', 'Reference-code tracking', 'Evidence attachments', 'Location mapping', 'English, French, Kinyarwanda, and Kiswahili support', 'Moderator verification', 'Public dashboards', 'Data filtering and trend analysis'],
     screenshots: [],
     outcome: 'A cross-platform civic technology project designed to increase safe reporting, public accountability, and access to anonymized governance information.',
@@ -58,9 +57,7 @@ export const projects: Project[] = [
   {
     slug: 'exam-prep',
     name: 'ExamPrep',
-    image: '/projects/project-placeholder.svg',
     github: 'https://github.com/Darlington6/exam_prep',
-    live: 'https://examprep-app.duckdns.org/',
     technologies: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS', 'Node.js 24', 'Express', 'MongoDB', 'Azure Cosmos DB', 'JWT', 'Jest', 'Docker', 'GitHub Actions', 'Ansible', 'Terraform', 'Azure'],
     summary: 'A full-stack examination practice platform helping African students prepare through timed questions, instant feedback, and progress tracking.',
     overview: 'ExamPrep allows secondary school, university, and professional certification learners to take multiple-choice practice exams, receive explanations, review previous attempts, and monitor improvement.',
@@ -68,10 +65,10 @@ export const projects: Project[] = [
     solution: 'A responsive MERN application with student and administrator roles, timed exams, automatic scoring, answer explanations, attempt history, and external question API integration.',
     role: 'Frontend engineering, continuous integration, and security.',
     challenges: ['Secure role-based authentication', 'Timed exam sessions and automatic submission', 'Automated testing and container security scanning', 'Infrastructure provisioning and private network deployment', 'Automated deployment through a bastion host'],
-    architecture: 'The React frontend and Express backend run in Docker containers on a private Azure virtual machine. Nginx on a public bastion host provides TLS and reverse proxying. Azure Cosmos DB provides the MongoDB-compatible production database, Azure Container Registry stores images, Terraform provisions infrastructure, and Ansible deploys through SSH ProxyJump.',
+    architecture: 'The production architecture is designed to run the React frontend and Express backend in Docker containers on a private Azure virtual machine. Nginx on a public bastion host provides TLS and reverse proxying. Azure Cosmos DB provides the MongoDB-compatible database, Azure Container Registry stores images, Terraform provisions infrastructure, and Ansible deploys through SSH ProxyJump.',
     features: ['Secure registration and authentication', 'Timed practice exams', 'Instant scoring and explanations', 'Attempt history and progress tracking', 'Admin exam and question management', 'External question API integration', 'Password reset email', 'Responsive light and dark themes'],
     screenshots: [],
-    outcome: 'A deployed examination platform with automated CI, security scanning, infrastructure provisioning, container delivery, and Azure deployment workflows.',
+    outcome: 'A deployment-ready examination platform with automated CI, security scanning, infrastructure provisioning, container delivery, and Azure deployment workflows.',
     collaborators: ['Desmond Tunyinko', 'Nmesoma Solomon Peter', 'Sharangabo Edouard'],
   },
   {
@@ -88,3 +85,12 @@ export const projects: Project[] = [
     outcome: 'A deployed platform that brings agricultural services and market access into one workflow for Rwandan farmers and service providers.',
   },
 ]
+
+const projectOrder = [
+  'digital-creative-infrastructure-platform',
+  'post-harvest-manager',
+  'civicvoice-mobile-app',
+  'exam-prep',
+]
+
+projects.sort((a, b) => projectOrder.indexOf(a.slug) - projectOrder.indexOf(b.slug))

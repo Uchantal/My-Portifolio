@@ -26,8 +26,8 @@ export function Hero() {
         <h2>Full Stack Software Engineer based in Rwanda.</h2>
         <p>{site.intro}</p>
         <div className="hero-actions">
-          <Link href="/projects">View my projects</Link>
-          <a href={`mailto:${site.email}`}>Contact me</a>
+          <Link href="/projects" className="hero-action-button">View my projects</Link>
+          <Link href="/contact" className="hero-action-button">Contact me</Link>
         </div>
       </div>
     </div>

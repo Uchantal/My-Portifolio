@@ -9,7 +9,9 @@ import { site } from '../data/site'
 const links = [
   { label: 'Home', href: '/#home' },
   { label: 'Projects', href: '/projects' },
-  { label: 'Contact', href: site.linkedin },
+  { label: 'Technologies', href: '/technologies' },
+  { label: 'Education', href: '/#education' },
+  { label: 'Contact', href: '/contact' },
 ]
 export function Navbar() {
   const [open, setOpen] = useState(false)
