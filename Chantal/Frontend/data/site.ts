@@ -1,9 +1,12 @@
 export const site = {
   name: 'Chantal',
   role: 'Full-Stack Software Engineer',
-  email: 'your.email@example.com',
+  email: 'uwimachantal025@gmail.com',
   github: 'https://github.com/Uchantal',
   linkedin: 'https://www.linkedin.com/in/chantal-uwimana-b4057b293/',
+  instagram: 'https://www.instagram.com/chantl_shi/',
+  facebook: 'https://facebook.com/your-username',
+  whatsapp: 'https://wa.me/250000000000',
   intro: 'I build modern web and mobile applications, from user interfaces and backend APIs to databases, cloud deployment, DevOps, and AI-enabled features.',
 }
 

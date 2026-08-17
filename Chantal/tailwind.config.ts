@@ -4,7 +4,7 @@ export default {
   content: ['./app/**/*.{js,ts,jsx,tsx,mdx}', './Frontend/**/*.{js,ts,jsx,tsx,mdx}'],
   theme: {
     extend: {
-      colors: { ink: '#080b0a', panel: '#101512', accent: '#43e08f', muted: '#9ba6a0' },
+      colors: { ink: '#0d1b35', panel: '#172947', accent: '#e2a500', muted: '#d8d2c5' },
       fontFamily: { sans: ['var(--font-inter)', 'sans-serif'], display: ['var(--font-space)', 'sans-serif'] },
     },
   },
